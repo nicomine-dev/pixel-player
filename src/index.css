@@ -1,9 +1,12 @@
 :root {
-  background-color: rgb(23, 23, 26);
+  background-color: #0d0d1a;
+  background-image:
+    linear-gradient(rgba(255, 157, 226, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 157, 226, 0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
   display: flex;
   width: 100dvw;
   height: 100dvh;
-
   align-items: center;
   justify-content: center;
 }
